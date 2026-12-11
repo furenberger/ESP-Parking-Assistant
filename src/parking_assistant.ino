@@ -902,6 +902,7 @@ void writeConfigFile(bool restart_ESP) {
     json["tof_clk_pin"] = tofClk_Pin;
     json["onboard_led_pin"] = onboardLED_Pin;
     json["led_count"] = numLEDs;
+    json["milli_amps"] = milliamps;
     json["right_led_wiring"] = (rightLEDWiring ? 1 : 0);
     json["led_brightness_active"] = defaultBrightness;
     json["led_brightness_sleep"] = sleepBrightness_dflt;
